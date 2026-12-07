@@ -1,0 +1,232 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101010;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 0 30px;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* HEADER */
+
+.head {
+    height: 65px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #292929;
+    margin-bottom: 10px;
+}
+
+.logo h4 {
+    color: #a78bfa;
+    font-size: 17px;
+}
+
+.nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav li {
+    color: #ddd;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn {
+    background: #a78bfa;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.section {
+    height: 36vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    gap: 30px;
+}
+
+.left {
+    flex: 1;
+}
+
+.left p:first-child {
+    color: #a78bfa;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.left h1 {
+    font-size: 38px;
+    line-height: 1.15;
+    margin-bottom: 12px;
+}
+
+.left h1 span {
+    display: block;
+    color: #a78bfa;
+}
+
+.left p {
+    color: #aaa;
+    font-size: 15px;
+    margin-bottom: 17px;
+}
+
+.img_section,
+.imd_section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img_section img,
+.imd_section img {
+    width: 100%;
+    max-width: 260px;
+    height: 250px;
+    object-fit: contain;
+}
+
+/* CARDS */
+
+.cont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 89px 10% 15px;
+}
+
+.cont2,
+.ton {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card {
+    background: #1c1c1c;
+    border: 1px solid #333;
+    padding: 10px 15px;
+    border-radius: 8px;
+    color: #ddd;
+    font-size: 13px;
+}
+
+.ton {
+    color: #a78bfa;
+}
+
+/* FOOTER */
+
+.foot {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 0 10%;
+}
+
+.foot1 {
+    background: #1c1c1c;
+    border: 1px solid #292929;
+    border-radius: 10px;
+    padding: 13px;
+    min-width: 0;
+}
+
+.foot1 h3 {
+    color: #a78bfa;
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+.foot1 h4{
+    color: #a78bfa;
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+
+.foot1 p {
+    color: #999;
+    font-size: 12px;
+}
+
+/* HOVER */
+
+.btn:hover {
+    background: #ff8acb;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #a78bfa;
+    transition: 0.3s;
+}
+
+
+
+@media (max-width: 768px) {
+    body {
+        padding: 0 12px;
+    }
+
+    .section {
+        padding: 10px 2%;
+    }
+
+    .left h1 {
+        font-size: 25px;
+    }
+
+    .img_section img,
+    .imd_section img {
+        max-width: 180px;
+        height: 180px;
+    }
+
+    .nav ul {
+        gap: 10px;
+        font-size: 11px;
+    }
+
+    .cont {
+        margin-left: 0;
+        margin-right: 0;
+        gap: 6px;
+    }
+
+    .card {
+        padding: 7px;
+        font-size: 11px;
+    }
+
+    .foot {
+        margin: 0;
+        gap: 7px;
+    }
+
+    .foot1 {
+        padding: 8px;
+    }
+
+    .foot1 h3 {
+        font-size: 12px;
+    }
+}
