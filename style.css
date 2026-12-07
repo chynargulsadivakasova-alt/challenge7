@@ -14,7 +14,6 @@ body {
     overflow: hidden;
 }
 
-/* HEADER */
 
 .head {
     height: 65px;
@@ -105,7 +104,6 @@ body {
     object-fit: contain;
 }
 
-/* CARDS */
 
 .cont {
     display: flex;
@@ -135,7 +133,7 @@ body {
     color: #a78bfa;
 }
 
-/* FOOTER */
+
 
 .foot {
     display: grid;
@@ -168,7 +166,7 @@ body {
     font-size: 12px;
 }
 
-/* HOVER */
+
 
 .btn:hover {
     background: #ff8acb;
@@ -182,51 +180,3 @@ body {
 
 
 
-@media (max-width: 768px) {
-    body {
-        padding: 0 12px;
-    }
-
-    .section {
-        padding: 10px 2%;
-    }
-
-    .left h1 {
-        font-size: 25px;
-    }
-
-    .img_section img,
-    .imd_section img {
-        max-width: 180px;
-        height: 180px;
-    }
-
-    .nav ul {
-        gap: 10px;
-        font-size: 11px;
-    }
-
-    .cont {
-        margin-left: 0;
-        margin-right: 0;
-        gap: 6px;
-    }
-
-    .card {
-        padding: 7px;
-        font-size: 11px;
-    }
-
-    .foot {
-        margin: 0;
-        gap: 7px;
-    }
-
-    .foot1 {
-        padding: 8px;
-    }
-
-    .foot1 h3 {
-        font-size: 12px;
-    }
-}
